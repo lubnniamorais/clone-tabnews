@@ -1,7 +1,9 @@
 function Home() {
   return (
-    <h1>Os tchazinhos são meus amigos</h1>
-  )
+    <div>
+      <h1>Os tchazinhos são meus amigos</h1>
+    </div>
+  );
 }
 
-export default Home
+export default Home;
