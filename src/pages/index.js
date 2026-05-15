@@ -1,7 +1,7 @@
 function Home() {
   return (
     <div>
-      <h1>Os tchazinhos são meus amigos</h1>
+      <h1>Hoje está fazendo sol</h1>
     </div>
   );
 }
